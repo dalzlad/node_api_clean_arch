@@ -2,7 +2,7 @@ import LoginUser from "../../application/use-cases/LoginUser.js";
 import UserRepository from "../../infrastructure/repositories/UserRepositoryMongo.js";
 import PasswordEncrypter from "../../infrastructure/security/password_encrypter.js";
 import TokenGenerator from "../../infrastructure/security/token_generator.js";
-import UserModel from "../../domain/models/User.js";
+import UserModel from "../../domain/entities/User.js";
 
 
 

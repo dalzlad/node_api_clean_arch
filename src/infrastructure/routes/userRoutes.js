@@ -14,7 +14,7 @@ const router = Router();
 router.post("/", createUser);
 router.get("/", authMiddleware, getUsers);
 router.get("/:id", getUserById);
-router.put("/:id", updateUser);
+router.put("/:id", authMiddleware, updateUser);
 router.delete("/:id", deleteUser);
 
 export default router

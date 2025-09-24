@@ -4,5 +4,5 @@ import loginRoutes from "../infrastructure/routes/loginRoutes.js"
 const app = express();
 app.use(express.json());
 app.use("/api/users", userRoutes);
-app.use("/api/login", loginRoutes)
+app.use("/api/login", loginRoutes);
 export default app;

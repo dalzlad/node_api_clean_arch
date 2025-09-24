@@ -1,3 +1,5 @@
+import User from "../../domain/entities/User.js";
+
 export default class CreateUser {
     constructor(userRepository, passwordEncrypter) {
       this.userRepository = userRepository;
@@ -5,7 +7,8 @@ export default class CreateUser {
     }
   
     async execute(userData) {
-      const { name, email, password } = userData;
+      const user = new User(userData);
+      const { name, email, password } = user;
       // encriptar la contraseña antes de guardar
       const hashedPassword = await this.passwordEncrypter.hashPassword(password);
 
